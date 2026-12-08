@@ -1,6 +1,11 @@
 # Supplemental Materials
 
-Read the first two before you start. They are also the two printed sources in the hard-copy folder.
+Read the first two before you start. They are also the two printed sources in the hard-copy folder, and saved copies are in this folder:
+
+- `01_explainer_google_musiq_blog.pdf`
+- `02_article_uva_log_transformations.pdf`
+
+The original pages are linked below.
 
 ## 1. Explainer: how a computer judges a photo (read first, ~10 min)
 
